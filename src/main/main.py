@@ -51,4 +51,5 @@ if __name__ == "__main__":
     df = get_data(prefix_name, year, month, FILE_PATH)
 
     write_minio(df, bucket_name, f"{prefix_name}_{year:04d}-{month:02d}.parquet")
+    # Adicionei no databricks como teste
 
